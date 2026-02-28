@@ -1,2 +1,18 @@
 # Flipkart-Automation-Task1
-This repository contains an automation testing assignment implemented using Selenium WebDriver . The script automates Flipkart product search, applies filters, validates product availability, captures screenshots, and demonstrates end-to-end automation execution with detailed setup instructions and execution video.
+## Project
+Flipkart Automation using Selenium WebDriver
+
+## How to Run
+1. Import project into Eclipse
+2. Right click project → Maven → Update Project
+3. Run Flipkart.java as Java Application
+
+## Tools Used
+- Java
+- Selenium WebDriver
+- Maven
+
+Execution video and screenshot attached.
+
+## Author
+harish umachagi
